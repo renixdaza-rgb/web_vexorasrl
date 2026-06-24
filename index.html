@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VEXORA SRL — Soluciones Tecnológicas Empresariales</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/vexora.css">
+<script>(function(){var t=localStorage.getItem('theme');if(t){document.documentElement.setAttribute('data-theme',t)}else if(window.matchMedia('(prefers-color-scheme:light)').matches){document.documentElement.setAttribute('data-theme','light')}})()</script>
+</head>
+<body>
+<div class="custom-cursor"></div>
+<div class="custom-cursor-dot"></div>
+
+<header>
+  <nav class="wrap">
+    <div class="logo" onclick="document.querySelector('[data-tab=inicio]').click()"><img src="img/vexora-logo.svg" alt="VEXORA SRL" style="height:28px;width:auto;display:block"></div>
+    <button class="nav-toggle" aria-label="Menú" aria-expanded="false">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </button>
+    <div class="navlinks">
+      <button class="nav-tab active" data-tab="inicio">Inicio</button>
+      <button class="nav-tab" data-tab="divisiones">Divisiones</button>
+      <button class="nav-tab" data-tab="postventa">Post venta</button>
+      <button class="nav-tab" data-tab="contacto">Contáctenos</button>
+      <button class="theme-toggle" aria-label="Cambiar tema">
+        <svg class="sun-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="5"/>
+          <line x1="12" y1="2" x2="12" y2="4"/>
+          <line x1="12" y1="20" x2="12" y2="22"/>
+          <line x1="4.93" y1="4.93" x2="6.34" y2="6.34"/>
+          <line x1="17.66" y1="17.66" x2="19.07" y2="19.07"/>
+          <line x1="2" y1="12" x2="4" y2="12"/>
+          <line x1="20" y1="12" x2="22" y2="12"/>
+          <line x1="4.93" y1="19.07" x2="6.34" y2="17.66"/>
+          <line x1="17.66" y1="6.34" x2="19.07" y2="4.93"/>
+        </svg>
+        <svg class="moon-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
+      </button>
+    </div>
+
+  </nav>
+</header>
+<div class="menu-backdrop"></div>
+
+<!-- ============================================================ -->
+<!-- INICIO -->
+<!-- ============================================================ -->
+<div id="inicio" class="tab-page active">
+  <div class="hero">
+    <div class="parallax-bg">
+      <canvas id="hero-network-canvas"></canvas>
+      <div class="parallax-grid" data-speed=".1"></div>
+      <div class="parallax-orbe" data-speed=".04" style="top:10%;left:-5%;width:500px;height:500px;background:var(--amber);opacity:.06"></div>
+      <div class="parallax-orbe" data-speed=".07" style="bottom:0;right:-8%;width:600px;height:600px;background:#6b5eff;opacity:.04"></div>
+    </div>
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow reveal">Integrador de soluciones tecnológicas empresariales</p>
+        <h1 class="reveal" style="transition-delay:.08s">Soluciones tecnológicas para impulsar el <span>futuro</span> de su organización</h1>
+        <p class="lead reveal" style="transition-delay:.16s">Integramos infraestructura, seguridad, conectividad, automatización e innovación, garantizando continuidad operativa y resultados de alto impacto.</p>
+        <div class="hero-actions reveal" style="transition-delay:.24s">
+          <button class="btn btn-primary" onclick="document.querySelector('[data-tab=divisiones]').click()">Conocer divisiones →</button>
+
+        </div>
+      </div>
+      <div class="hero-visual reveal" style="transition-delay:.2s">
+        <div class="glass-screen">
+          <img src="images/hero_tech.png" alt="Vexora Tech Integration" class="hero-img">
+          <div class="visual-badge b-infra">
+            <span class="pulse-dot"></span>
+            <span>Infraestructura tecnológica</span>
+          </div>
+          <div class="visual-badge b-segint">
+            <span class="pulse-dot-amber"></span>
+            <span>Seguridad integral</span>
+          </div>
+          <div class="visual-badge b-contop">
+            <span class="pulse-dot"></span>
+            <span>Continuidad operativa</span>
+          </div>
+          <div class="visual-badge b-transdig">
+            <span class="pulse-dot-amber"></span>
+            <span>Transformación digital</span>
+          </div>
+          <div class="visual-badge b-ingsoft">
+            <span class="pulse-dot"></span>
+            <span>Ingeniería de software</span>
+          </div>
+          <div class="visual-badge b-segcrit">
+            <span class="pulse-dot-amber"></span>
+            <span>Seguridad crítica</span>
+          </div>
+          <div class="visual-badge b-postventa">
+            <span class="pulse-dot"></span>
+            <span>Servicio post venta</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section>
+    <div class="parallax-bg">
+      <div class="parallax-orbe" data-speed=".03" style="top:20%;right:10%;width:400px;height:400px;background:var(--amber);opacity:.03"></div>
+    </div>
+    <div class="wrap about-row">
+      <div>
+        <div class="reveal">
+          <p class="section-eyebrow">Quiénes somos</p>
+          <h2>Más que un proveedor de tecnología, un socio estratégico</h2>
+          <p style="color:var(--text-mute);font-size:15.5px;margin-top:18px">VEXORA SRL nace con el propósito de transformar la manera en que las organizaciones integran y gestionan la tecnología en sus operaciones. Acompañamos a cada cliente durante todo el ciclo de vida de sus proyectos, con soporte especializado y soluciones alineadas a sus objetivos de negocio.</p>
+        </div>
+        <div class="mv-grid">
+          <div class="mv-card reveal"><h4>Misión</h4><p>Impulsar el crecimiento y la transformación de las organizaciones mediante soluciones tecnológicas empresariales innovadoras, integrales y confiables.</p></div>
+          <div class="mv-card reveal" style="transition-delay:.1s"><h4>Visión</h4><p>Ser una empresa referente en Bolivia en integración de soluciones tecnológicas empresariales, reconocida por su innovación, calidad y capacidad técnica.</p></div>
+        </div>
+      </div>
+      <div class="about-visual reveal" style="transition-delay:.12s">
+        <div class="glass-screen">
+          <img src="images/about_team.png" alt="Vexora Team" class="about-img">
+        </div>
+      </div>
+    </div>
+    <div class="wrap" style="margin-top: 48px;">
+      <div class="about-stats reveal" style="transition-delay:.16s">
+        <div class="stat"><div class="n">06</div><div class="l">Divisiones especializadas</div></div>
+        <div class="stat"><div class="n">24/7</div><div class="l">Monitoreo y soporte</div></div>
+        <div class="stat"><div class="n">100%</div><div class="l">Ciclo de vida acompañado</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="parallax-bg">
+      <div class="parallax-grid" data-speed=".08"></div>
+      <div class="parallax-orbe" data-speed=".03" style="bottom:0;left:50%;width:500px;height:500px;background:#6b5eff;opacity:.03"></div>
+    </div>
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="section-eyebrow">Nuestro valor</p>
+        <h2>Lo que sostiene cada proyecto</h2>
+      </div>
+      <div class="valor-grid">
+        <div class="valor-item glass-card reveal">
+          <div class="ic">
+            <svg class="val-icon" viewBox="0 0 24 24" fill="none" stroke="var(--amber)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/><circle cx="12" cy="12" r="4"/></svg>
+          </div>
+          <h3>Innovación</h3>
+          <p>Tecnologías modernas para impulsar la transformación digital.</p>
+        </div>
+        <div class="valor-item glass-card reveal" style="transition-delay:.08s">
+          <div class="ic">
+            <svg class="val-icon" viewBox="0 0 24 24" fill="none" stroke="var(--amber)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21.5 2v6h-6M21.34 15.57a10 10 0 1 1-.57-8.38l5.67-5.67"/></svg>
+          </div>
+          <h3>Continuidad</h3>
+          <p>Disponibilidad permanente de la infraestructura.</p>
+        </div>
+        <div class="valor-item glass-card reveal" style="transition-delay:.16s">
+          <div class="ic">
+            <svg class="val-icon" viewBox="0 0 24 24" fill="none" stroke="var(--amber)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3>Experiencia</h3>
+          <p>Equipo multidisciplinario altamente especializado.</p>
+        </div>
+        <div class="valor-item glass-card reveal" style="transition-delay:.24s">
+          <div class="ic">
+            <svg class="val-icon" viewBox="0 0 24 24" fill="none" stroke="var(--amber)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M12 7v5M12 15h.01"/></svg>
+          </div>
+          <h3>Soporte</h3>
+          <p>Acompañamiento experto durante todo el ciclo de vida.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta glass-card reveal">
+        <h2>¿Está listo para transformar su infraestructura tecnológica?</h2>
+        <p>Nuestro equipo está preparado para acompañarlo en cada etapa del proyecto.</p>
+        <button class="btn btn-primary" onclick="document.querySelector('[data-tab=contacto]').click()">Solicitar asesoría →</button>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot-row">
+        <div class="col" style="max-width:280px">
+<img src="img/vexora-logo.svg" alt="VEXORA SRL" style="height:26px;width:auto;display:block;margin-bottom:14px">
+        <p>Integramos tecnología, experiencia e innovación para impulsar el crecimiento y la continuidad operativa de las organizaciones.</p>
+        </div>
+        <div class="col">
+          <h4>Contacto</h4>
+          <a href="mailto:info@vexorabolivia.com"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg> info@vexorabolivia.com</a>
+          <a><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg> La Paz, Bolivia</a>
+        </div>
+        <div class="col">
+          <h4>Redes sociales</h4>
+          <a href="https://www.linkedin.com/company/vexora-srl/?viewAsMember=true" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg> LinkedIn</a>
+          <a href="https://www.facebook.com/profile.php?id=61577454867590" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg> Facebook</a>
+          <a href="https://www.tiktok.com/@vexorasrl" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg> TikTok</a>
+          <a href="https://www.youtube.com/@VEXORASRL" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg> YouTube</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© VEXORA SRL — Todos los derechos reservados.</span>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<!-- ============================================================ -->
+<!-- DIVISIONES -->
+<!-- ============================================================ -->
+<div id="divisiones" class="tab-page">
+  <div class="parallax-bg">
+    <div class="parallax-orbe" data-speed=".05" style="top:-5%;left:-5%;width:600px;height:600px;background:var(--amber);opacity:.04"></div>
+    <div class="parallax-orbe" data-speed=".03" style="bottom:0;right:-5%;width:400px;height:400px;background:#6b5eff;opacity:.03"></div>
+  </div>
+
+  <div class="subhero">
+    <div class="wrap">
+      <p class="subhero-num reveal">NUESTRAS DIVISIONES</p>
+      <h1 class="reveal" style="transition-delay:.08s">Seis frentes, una sola estrategia de integración</h1>
+      <p class="lead reveal" style="transition-delay:.16s">Cada división resuelve una capa distinta de la operación de su organización, diseñadas para funcionar de forma conjunta.</p>
+    </div>
+  </div>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+
+      <!-- 01 -->
+      <div class="div-card glass-card reveal">
+        <span class="div-arrow">↗</span>
+        <div class="div-num">01</div>
+        <h3>Infraestructura tecnológica</h3>
+        <p>Redes, conectividad, telefonía IP, cableado estructurado y data center.</p>
+      </div>
+      <div class="div-expand"><div class="div-expand-inner">
+        <div class="div-detail-row">
+          <div class="div-detail-img">
+            <div class="glass-screen">
+              <img src="images/infra_tech.png" alt="Infraestructura tecnológica">
+            </div>
+          </div>
+          <div class="div-detail-info">
+            <h4 class="detail-section-title">Beneficios clave</h4>
+            <div class="benefits">
+              <div class="benefit"><span class="chk">＋</span><p>Alta disponibilidad.</p></div>
+              <div class="benefit"><span class="chk">＋</span><p>Escalabilidad.</p></div>
+              <div class="benefit"><span class="chk">＋</span><p>Seguridad empresarial.</p></div>
+              <div class="benefit"><span class="chk">＋</span><p>Optimización de recursos.</p></div>
+              <div class="benefit"><span class="chk">＋</span><p>Tecnología certificada.</p></div>
+            </div>
+            <h4 class="detail-section-title" style="margin-top:20px">Proceso de implementación</h4>
+            <div class="process">
+              <div class="process-step"><div class="process-num">01</div><div><h3>Diagnóstico</h3></div></div>
+              <div class="process-step"><div class="process-num">02</div><div><h3>Diseño</h3></div></div>
+              <div class="process-step"><div class="process-num">03</div><div><h3>Implementación</h3></div></div>
+              <div class="process-step"><div class="process-num">04</div><div><h3>Validación</h3></div></div>
+              <div class="process-step"><div class="process-num">05</div><div><h3>Soporte</h3></div></div>
+            </div>
+          </div>
+        </div>
+        <h4 class="detail-section-title" style="margin-top:28px; margin-bottom:12px;">Soluciones detalladas</h4>
+        <div class="sol-grid">
+          <div class="sol-card glass-card"><div class="ic">01</div><h3>Redes empresariales</h3><p>Diseño, implementación y optimización de redes seguras y de alto rendimiento.</p></div>
+          <div class="sol-card glass-card"><div class="ic">02</div><h3>Conectividad</h3><p>Soluciones confiables que aseguran la comunicación de su organización.</p></div>
+          <div class="sol-card glass-card"><div class="ic">03</div><h3>Telefonía IP integrada</h3><p>Plataformas de comunicación unificada para mejorar la productividad.</p></div>
+          <div class="sol-card glass-card"><div class="ic">04</div><h3>Cableado estructurado</h3><p>Infraestructura certificada para voz, datos y energía.</p></div>
+          <div class="sol-card glass-card"><div class="ic">05</div><h3>Data center</h3><p>Implementación y modernización de centros de datos empresariales.</p></div>
+        </div>
+      </div></div>
+
+      <!-- 02 -->
+      <div class="div-card glass-card reveal" style="transition-delay:.05s">
+        <span class="div-arrow">↗</span>
+        <div class="div-num">02</div>
+        <h3>Seguridad integral</h3>
+        <p>Videovigilancia inteligente, control de acceso y detección de amenazas.</p>
+      </div>
+      <div class="div-expand"><div class="div-expand-inner">
+        <div class="div-detail-row">
+          <div class="div-detail-img">
+            <div class="glass-screen">
+              <img src="images/security_intel.png" alt="Seguridad Integral">
+            </div>
+          </div>
+          <div class="div-detail-info">
+            <h4 class="detail-section-title">Beneficios clave</h4>
+            <div class="benefits">
+              <div class="benefit"><span class="chk">＋</span><p>Prevención de riesgos.</p></div>
+              <div class="benefit"><span class="chk">＋</span><p>Monitoreo 24/7.</p></div>
+              <div class="benefit"><span class="chk">＋</span><p>Trazabilidad.</p></div>
+              <div class="benefit"><span class="chk">＋</span><p>Respuesta inmediata.</p></div>
+              <div class="benefit"><span class="chk">＋</span><p>Cumplimiento de estándares.</p></div>
+            </div>
+            <h4 class="detail-section-title" style="margin-top:20px">Proceso de implementación</h4>
+            <div class="process">
+              <div class="process-step"><div class="process-num">01</div><div><h3>Diagnóstico</h3></div></div>
+              <div class="process-step"><div class="process-num">02</div><div><h3>Diseño</h3></div></div>
+              <div class="process-step"><div class="process-num">03</div><div><h3>Implementación</h3></div></div>
+              <div class="process-step"><div class="process-num">04</div><div><h3>Monitoreo</h3></div></div>
+              <div class="process-step"><div class="process-num">05</div><div><h3>Soporte</h3></div></div>
+            </div>
+          </div>
+        </div>
+        <h4 class="detail-section-title" style="margin-top:28px; margin-bottom:12px;">Soluciones detalladas</h4>
+        <div class="sol-grid">
+          <div class="sol-card glass-card"><div class="ic">01</div><h3>Videovigilancia inteligente</h3><p>Analítica de video avanzada y monitoreo remoto centralizado.</p></div>
+          <div class="sol-card glass-card"><div class="ic">02</div><h3>Control de acceso</h3><p>Gestión inteligente y biométrica de accesos y visitantes.</p></div>
+          <div class="sol-card glass-card"><div class="ic">03</div><h3>Detección de amenazas</h3><p>Sistemas de alarmas técnicas y sensores de respuesta temprana.</p></div>
+          <div class="sol-card glass-card"><div class="ic">04</div><h3>Soluciones integradas</h3><p>Administración unificada desde plataformas de software dedicadas.</p></div>
+        </div>
+      </div></div>
+
+      <!-- 03 -->
+      <div class="div-card glass-card reveal" style="transition-delay:.1s">
+        <span class="div-arrow">↗</span>
+        <div class="div-num">03</div>
+        <h3>Continuidad operativa</h3>
+        <p>Respaldo, alta disponibilidad, monitoreo 24/7 y planes de continuidad.</p>
+      </div>
+      <div class="div-expand"><div class="div-expand-inner">
+        <div class="div-detail-row">
+          <div class="div-detail-img">
+            <div class="glass-screen">
+              <img src="images/continuity_op.png" alt="Continuidad Operativa">
+            </div>
+          </div>
+          <div class="div-detail-info">
+            <h4 class="detail-section-title">Beneficios clave</h4>
+            <div class="benefits">
+              <div class="benefit"><span class="chk">＋</span><p>Reducción de inactividad.</p></div>
+              <div class="benefit"><span class="chk">＋</span><p>Protección de datos.</p></div>
+              <div class="benefit"><span class="chk">＋</span><p>Recuperación rápida.</p></div>
+              <div class="benefit"><span class="chk">＋</span><p>Reducción de riesgos.</p></div>
+              <div class="benefit"><span class="chk">＋</span><p>Cumplimiento normativo.</p></div>
+            </div>
+            <h4 class="detail-section-title" style="margin-top:20px">Proceso de implementación</h4>
+            <div class="process">
+              <div class="process-step"><div class="process-num">01</div><div><h3>Análisis</h3></div></div>
+              <div class="process-step"><div class="process-num">02</div><div><h3>Estrategia</h3></div></div>
+              <div class="process-step"><div class="process-num">03</div><div><h3>Despliegue</h3></div></div>
+              <div class="process-step"><div class="process-num">04</div><div><h3>Pruebas</h3></div></div>
+              <div class="process-step"><div class="process-num">05</div><div><h3>Monitoreo</h3></div></div>
+            </div>
+          </div>
+        </div>
+        <h4 class="detail-section-title" style="margin-top:28px; margin-bottom:12px;">Soluciones detalladas</h4>
+        <div class="sol-grid">
+          <div class="sol-card glass-card"><div class="ic">01</div><h3>Respaldo y recuperación</h3><p>Protección automatizada y recuperación de información crítica empresarial.</p></div>
+          <div class="sol-card glass-card"><div class="ic">02</div><h3>Alta disponibilidad</h3><p>Diseño y despliegue de infraestructuras de IT redundantes con failover.</p></div>
+          <div class="sol-card glass-card"><div class="ic">03</div><h3>Monitoreo 24/7</h3><p>Supervisión proactiva constante de sistemas, redes y servidores.</p></div>
+          <div class="sol-card glass-card"><div class="ic">04</div><h3>Planes de continuidad</h3><p>Desarrollo de planes BCP y DRP personalizados para contingencias.</p></div>
+        </div>
+      </div></div>
+
+      <!-- 04 -->
+      <div class="div-card glass-card reveal" style="transition-delay:.15s">
+        <span class="div-arrow">↗</span>
+        <div class="div-num">04</div>
+        <h3>Transformación digital y colaboración</h3>
+        <p>Automatización, nube, analítica e inteligencia, experiencia digital.</p>
+      </div>
+      <div class="div-expand"><div class="div-expand-inner">
+        <div class="div-detail-row">
+          <div class="div-detail-img">
+            <div class="glass-screen">
+              <img src="images/digital_trans.png" alt="Transformación Digital">
+            </div>
+          </div>
+          <div class="div-detail-info">
+            <h4 class="detail-section-title">Beneficios clave</h4>
+            <div class="benefits">
+              <div class="benefit"><span class="chk">＋</span><p>Mayor productividad.</p></div>
+              <div class="benefit"><span class="chk">＋</span><p>Reducción de costos.</p></div>
+              <div class="benefit"><span class="chk">＋</span><p>Agilidad operativa.</p></div>
+              <div class="benefit"><span class="chk">＋</span><p>Decisiones con datos.</p></div>
+              <div class="benefit"><span class="chk">＋</span><p>Ventaja competitiva.</p></div>
+            </div>
+            <h4 class="detail-section-title" style="margin-top:20px">Proceso de implementación</h4>
+            <div class="process">
+              <div class="process-step"><div class="process-num">01</div><div><h3>Auditoría</h3></div></div>
+              <div class="process-step"><div class="process-num">02</div><div><h3>Estrategia</h3></div></div>
+              <div class="process-step"><div class="process-num">03</div><div><h3>Migración</h3></div></div>
+              <div class="process-step"><div class="process-num">04</div><div><h3>Adopción</h3></div></div>
+              <div class="process-step"><div class="process-num">05</div><div><h3>Optimización</h3></div></div>
+            </div>
+          </div>
+        </div>
+        <h4 class="detail-section-title" style="margin-top:28px; margin-bottom:12px;">Soluciones detalladas</h4>
+        <div class="sol-grid">
+          <div class="sol-card glass-card"><div class="ic">01</div><h3>Automatización de procesos</h3><p>Modelado y digitalización de flujos operativos para eliminar cuellos de botella.</p></div>
+          <div class="sol-card glass-card"><div class="ic">02</div><h3>Soluciones en la nube</h3><p>Arquitectura, migración y gestión en entornos multinube e híbridos.</p></div>
+          <div class="sol-card glass-card"><div class="ic">03</div><h3>Analítica e inteligencia</h3><p>Estructuración de datos para toma de decisiones basada en Business Intelligence.</p></div>
+          <div class="sol-card glass-card"><div class="ic">04</div><h3>Experiencia digital</h3><p>Plataformas de trabajo remoto, portales web y entornos colaborativos modernos.</p></div>
+        </div>
+      </div></div>
+
+      <!-- 05 -->
+      <div class="div-card glass-card reveal" style="transition-delay:.2s">
+        <span class="div-arrow">↗</span>
+        <div class="div-num">05</div>
+        <h3>Ingeniería de software e innovación</h3>
+        <p>Desarrollo a medida, apps web y móviles, integración de sistemas.</p>
+      </div>
+      <div class="div-expand"><div class="div-expand-inner">
+        <div class="div-detail-row">
+          <div class="div-detail-img">
+            <div class="glass-screen">
+              <img src="images/software_eng.png" alt="Ingeniería de Software">
+            </div>
+          </div>
+          <div class="div-detail-info">
+            <h4 class="detail-section-title">Beneficios clave</h4>
+            <div class="benefits">
+              <div class="benefit"><span class="chk">＋</span><p>Soluciones a medida.</p></div>
+              <div class="benefit"><span class="chk">＋</span><p>Arquitectura moderna.</p></div>
+              <div class="benefit"><span class="chk">＋</span><p>Alta escalabilidad.</p></div>
+              <div class="benefit"><span class="chk">＋</span><p>Código seguro.</p></div>
+              <div class="benefit"><span class="chk">＋</span><p>Mantenimiento ágil.</p></div>
+            </div>
+            <h4 class="detail-section-title" style="margin-top:20px">Proceso de desarrollo</h4>
+            <div class="process">
+              <div class="process-step"><div class="process-num">01</div><div><h3>Requisitos</h3></div></div>
+              <div class="process-step"><div class="process-num">02</div><div><h3>Diseño UI</h3></div></div>
+              <div class="process-step"><div class="process-num">03</div><div><h3>Coding</h3></div></div>
+              <div class="process-step"><div class="process-num">04</div><div><h3>Testing</h3></div></div>
+              <div class="process-step"><div class="process-num">05</div><div><h3>Despliegue</h3></div></div>
+            </div>
+          </div>
+        </div>
+        <h4 class="detail-section-title" style="margin-top:28px; margin-bottom:12px;">Soluciones detalladas</h4>
+        <div class="sol-grid">
+          <div class="sol-card glass-card"><div class="ic">01</div><h3>Desarrollo a medida</h3><p>Diseño y construcción de sistemas exclusivos adaptados a la lógica del negocio.</p></div>
+          <div class="sol-card glass-card"><div class="ic">02</div><h3>Aplicaciones web y móviles</h3><p>Plataformas interactivas y responsivas para iOS, Android y navegadores.</p></div>
+          <div class="sol-card glass-card"><div class="ic">03</div><h3>Integración de sistemas</h3><p>Conexión robusta de múltiples plataformas mediante APIs seguras.</p></div>
+          <div class="sol-card glass-card"><div class="ic">04</div><h3>Calidad y seguridad</h3><p>Auditorías de código, pruebas de penetración y QA automatizado.</p></div>
+          <div class="sol-card glass-card"><div class="ic">05</div><h3>Soporte y evolución</h3><p>Mantenimiento correctivo, actualizaciones técnicas y soporte ágil.</p></div>
+        </div>
+      </div></div>
+
+      <!-- 06 -->
+      <div class="div-card glass-card reveal" style="transition-delay:.25s">
+        <span class="div-arrow">↗</span>
+        <div class="div-num">06</div>
+        <h3>Seguridad crítica y defensa tecnológica</h3>
+        <p>Seguridad fronteriza, institucional, aeroportuaria y gestión de riesgo.</p>
+      </div>
+      <div class="div-expand"><div class="div-expand-inner">
+        <div class="div-detail-row">
+          <div class="div-detail-img">
+            <div class="glass-screen">
+              <img src="images/critical_security.png" alt="Seguridad Crítica y Defensa">
+            </div>
+          </div>
+          <div class="div-detail-info">
+            <h4 class="detail-section-title">Beneficios clave</h4>
+            <div class="benefits">
+              <div class="benefit"><span class="chk">＋</span><p>Protección robusta.</p></div>
+              <div class="benefit"><span class="chk">＋</span><p>Monitoreo perimetral.</p></div>
+              <div class="benefit"><span class="chk">＋</span><p>Tecnología militar/civil.</p></div>
+              <div class="benefit"><span class="chk">＋</span><p>Detección proactiva.</p></div>
+              <div class="benefit"><span class="chk">＋</span><p>Operativa certificada.</p></div>
+            </div>
+            <h4 class="detail-section-title" style="margin-top:20px">Proceso de implementación</h4>
+            <div class="process">
+              <div class="process-step"><div class="process-num">01</div><div><h3>Análisis</h3></div></div>
+              <div class="process-step"><div class="process-num">02</div><div><h3>Estrategia</h3></div></div>
+              <div class="process-step"><div class="process-num">03</div><div><h3>Instalación</h3></div></div>
+              <div class="process-step"><div class="process-num">04</div><div><h3>Integración</h3></div></div>
+              <div class="process-step"><div class="process-num">05</div><div><h3>Soporte</h3></div></div>
+            </div>
+          </div>
+        </div>
+        <h4 class="detail-section-title" style="margin-top:28px; margin-bottom:12px;">Soluciones detalladas</h4>
+        <div class="sol-grid">
+          <div class="sol-card glass-card"><div class="ic">01</div><h3>Seguridad fronteriza</h3><p>Sistemas integrados de vigilancia de larga distancia, sensores térmicos y radares.</p></div>
+          <div class="sol-card glass-card"><div class="ic">02</div><h3>Seguridad institucional</h3><p>Blindaje tecnológico de sedes gubernamentales e instalaciones estratégicas.</p></div>
+          <div class="sol-card glass-card"><div class="ic">03</div><h3>Seguridad aeroportuaria</h3><p>Control de accesos automatizados, escáneres inteligentes y biometría.</p></div>
+          <div class="sol-card glass-card"><div class="ic">04</div><h3>Gestión integral del riesgo</h3><p>Consolas unificadas de mando para toma de decisiones tácticas en tiempo real.</p></div>
+        </div>
+      </div></div>
+
+      <div class="cta glass-card reveal" style="margin-top:48px">
+        <h2>¿Está listo para transformar su infraestructura tecnológica?</h2>
+        <p>Nuestro equipo está preparado para acompañarlo en cada etapa del proyecto.</p>
+        <button class="btn btn-primary" onclick="document.querySelector('[data-tab=contacto]').click()">Solicitar asesoría →</button>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============================================================ -->
+<!-- POST VENTA -->
+<!-- ============================================================ -->
+<div id="postventa" class="tab-page">
+  <div class="parallax-bg">
+    <div class="parallax-orbe" data-speed=".05" style="top:15%;right:-5%;width:450px;height:450px;background:var(--amber);opacity:.04"></div>
+    <div class="parallax-grid" data-speed=".08"></div>
+  </div>
+
+  <div class="subhero">
+    <div class="wrap">
+      <p class="subhero-num reveal">ACOMPAÑAMIENTO CONTINUO</p>
+      <h1 class="reveal" style="transition-delay:.08s">Servicio post venta</h1>
+      <p class="lead reveal" style="transition-delay:.16s">El compromiso de VEXORA continúa después de la implementación, garantizando soporte especializado y continuidad operativa.</p>
+    </div>
+  </div>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="section-eyebrow">Servicios</p>
+        <h2>Acompañamiento durante todo el ciclo de vida</h2>
+      </div>
+      <div class="postventa-row reveal">
+        <div class="postventa-visual">
+          <div class="glass-screen">
+            <img src="images/after_sales.png" alt="Soporte Técnico Especializado" class="after-sales-img">
+          </div>
+        </div>
+        <div class="sol-grid">
+          <div class="sol-card glass-card"><div class="ic">01</div><h3>Asesoramiento técnico</h3><p>Acompañamiento e ingeniería especializada para evaluar cambios o expansiones.</p></div>
+          <div class="sol-card glass-card"><div class="ic">02</div><h3>Instalación</h3><p>Despliegue, configuración fina e integración de hardware y software.</p></div>
+          <div class="sol-card glass-card"><div class="ic">03</div><h3>Mantenimiento preventivo</h3><p>Inspección regular de sistemas para prevenir fallas físicas y lógicas.</p></div>
+          <div class="sol-card glass-card"><div class="ic">04</div><h3>Mantenimiento correctivo</h3><p>Intervención ágil en sitio o remota para restaurar la operatividad.</p></div>
+          <div class="sol-card glass-card"><div class="ic">05</div><h3>Evaluación de proyectos</h3><p>Auditoría de rendimiento de la infraestructura implementada.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:rgba(19,22,28,.3);padding-top:72px;padding-bottom:72px">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="section-eyebrow">Beneficios</p>
+        <h2>Soporte que no se detiene</h2>
+      </div>
+      <div class="benefits reveal">
+        <div class="benefit"><span class="chk">＋</span><p>Respuesta rápida.</p></div>
+        <div class="benefit"><span class="chk">＋</span><p>Técnicos certificados.</p></div>
+        <div class="benefit"><span class="chk">＋</span><p>Soporte remoto.</p></div>
+        <div class="benefit"><span class="chk">＋</span><p>Soporte presencial.</p></div>
+        <div class="benefit"><span class="chk">＋</span><p>Acompañamiento continuo.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="section-eyebrow">Flujo de atención</p>
+        <h2>De la solicitud al cierre</h2>
+      </div>
+      <div class="process reveal">
+        <div class="process-step glass-card"><div class="process-num">01</div><div><h3>Solicitud</h3></div></div>
+        <div class="process-step glass-card"><div class="process-num">02</div><div><h3>Diagnóstico</h3></div></div>
+        <div class="process-step glass-card"><div class="process-num">03</div><div><h3>Asignación</h3></div></div>
+        <div class="process-step glass-card"><div class="process-num">04</div><div><h3>Intervención</h3></div></div>
+        <div class="process-step glass-card"><div class="process-num">05</div><div><h3>Seguimiento</h3></div></div>
+        <div class="process-step glass-card"><div class="process-num">06</div><div><h3>Cierre</h3></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta glass-card reveal">
+        <h2>¿Necesita soporte técnico?</h2>
+        <p>Nuestro equipo está listo para atenderlo.</p>
+        <button class="btn btn-primary" onclick="document.querySelector('[data-tab=contacto]').click()">Solicitar asesoría →</button>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot-row">
+        <div class="col" style="max-width:280px"><img src="img/vexora-logo.svg" alt="VEXORA SRL" style="height:26px;width:auto;display:block;margin-bottom:14px"><p>Integramos tecnología, experiencia e innovación para impulsar el crecimiento y la continuidad operativa de las organizaciones.</p></div>
+        <div class="col"><h4>Contacto</h4><a href="mailto:info@vexorabolivia.com"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg> info@vexorabolivia.com</a><a><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg> La Paz, Bolivia</a></div>
+        <div class="col">
+          <h4>Redes sociales</h4>
+          <a href="https://www.linkedin.com/company/vexora-srl/?viewAsMember=true" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg> LinkedIn</a>
+          <a href="https://www.facebook.com/profile.php?id=61577454867590" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg> Facebook</a>
+          <a href="https://www.tiktok.com/@vexorasrl" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg> TikTok</a>
+          <a href="https://www.youtube.com/@VEXORASRL" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg> YouTube</a>
+        </div>
+      </div>
+      <div class="foot-bottom"><span>© VEXORA SRL — Todos los derechos reservados.</span></div>
+    </div>
+  </footer>
+</div>
+
+<!-- CONTACTO -->
+<!-- ============================================================ -->
+<div id="contacto" class="tab-page">
+  <div class="parallax-bg">
+    <div class="parallax-orbe" data-speed=".04" style="top:5%;left:-8%;width:500px;height:500px;background:#6b5eff;opacity:.03"></div>
+    <div class="parallax-orbe" data-speed=".06" style="bottom:10%;right:10%;width:350px;height:350px;background:var(--amber);opacity:.04"></div>
+  </div>
+
+  <div class="subhero">
+    <div class="wrap">
+      <p class="subhero-num reveal">HABLEMOS</p>
+      <h1 class="reveal" style="transition-delay:.08s">Estamos listos para impulsar su próximo proyecto</h1>
+      <p class="lead reveal" style="transition-delay:.16s">Cuéntenos sus necesidades y nuestro equipo le brindará la mejor solución tecnológica.</p>
+    </div>
+  </div>
+
+  <section style="padding-top:0">
+    <div class="wrap contact-grid">
+      <form class="reveal glass-card" id="contactForm">
+        <div class="field-row">
+          <div class="field"><label for="nombre">Nombre completo</label><input id="nombre" type="text" placeholder="Ej. María Fernández" required></div>
+          <div class="field"><label for="empresa">Empresa</label><input id="empresa" type="text" placeholder="Nombre de su organización"></div>
+        </div>
+        <div class="field"><label for="correo">Correo electrónico</label><input id="correo" type="email" placeholder="nombre@empresa.com" required></div>
+        <div class="field"><label for="asunto">Asunto</label><input id="asunto" type="text" placeholder="¿En qué podemos ayudarle?"></div>
+        <div class="field"><label for="mensaje">Mensaje</label><textarea id="mensaje" placeholder="Cuéntenos brevemente su proyecto o necesidad"></textarea></div>
+        <button type="submit" class="btn btn-primary">Enviar mensaje →</button>
+        <p class="form-status mono" style="opacity:0">Mensaje listo para enviar.</p>
+      </form>
+
+      <div class="reveal" style="transition-delay:.12s">
+        <div class="contact-info glass-card">
+          <h3>Información de contacto</h3>
+          <div class="cinfo-item"><div class="lbl">Dirección</div><div class="val">La Paz, Bolivia.</div></div>
+          <div class="cinfo-item"><div class="lbl">Correo</div><div class="val">info@vexorabolivia.com</div></div>
+        </div>
+        <div class="glass-card" style="margin-top:16px;padding:8px;border-radius:var(--radius);overflow:hidden">
+          <iframe src="https://www.google.com/maps?q=-16.504113,-68.130754&z=19&output=embed" width="100%" height="220" style="border:0;border-radius:calc(var(--radius) - 6px);display:block" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot-row">
+        <div class="col" style="max-width:280px"><img src="img/vexora-logo.svg" alt="VEXORA SRL" style="height:26px;width:auto;display:block;margin-bottom:14px"><p>Integramos tecnología, experiencia e innovación para impulsar el crecimiento y la continuidad operativa de las organizaciones.</p></div>
+        <div class="col"><h4>Contacto</h4><a href="mailto:info@vexorabolivia.com"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg> info@vexorabolivia.com</a><a><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg> La Paz, Bolivia</a></div>
+        <div class="col">
+          <h4>Redes sociales</h4>
+          <a href="https://www.linkedin.com/company/vexora-srl/?viewAsMember=true" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg> LinkedIn</a>
+          <a href="https://www.facebook.com/profile.php?id=61577454867590" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg> Facebook</a>
+          <a href="https://www.tiktok.com/@vexorasrl" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg> TikTok</a>
+          <a href="https://www.youtube.com/@VEXORASRL" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg> YouTube</a>
+        </div>
+      </div>
+      <div class="foot-bottom"><span>© VEXORA SRL — Todos los derechos reservados.</span></div>
+    </div>
+  </footer>
+</div>
+
+<script src="js/vexora.js"></script>
+</body>
+</html>
